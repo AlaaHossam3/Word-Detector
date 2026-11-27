@@ -1,6 +1,6 @@
-# ⚡ Word Detector — YOLO11 OCR
+# ⚡ Word Detector — YOLO11
 
-An interactive Optical Character Recognition (OCR) application powered by YOLO11s and Streamlit. The application detects individual characters in images and reconstructs them into editable, machine-readable text.
+An interactive Character Detector application powered by YOLO11s and Streamlit. The application detects individual characters in images and reconstructs them into editable, machine-readable text.
 
 ## ✨ Features
 
@@ -8,7 +8,7 @@ An interactive Optical Character Recognition (OCR) application powered by YOLO11
 - Recognition of uppercase letters, lowercase letters, digits and punctuation.
 - Bounding box visualization for detected characters.
 - Multiline text reconstruction and automatic word spacing.
-- Editable OCR output and text file export.
+- Editable output and text file export.
 - Character confidence scores and inference timing.
 - Interactive, user-friendly Streamlit interface.
 
@@ -18,7 +18,7 @@ The application uses a custom-trained YOLO11s object detection model trained on 
 
 The training configuration uses 30 epochs, an image size of 640 pixels, a batch size of 16 and pretrained YOLO11s weights. Horizontal and vertical flipping are disabled to preserve character orientation.
 
-The OCR pipeline follows these steps:
+The pipeline follows these steps:
 
 1. Upload a text image.
 2. Detect individual characters using YOLO11s.
@@ -65,7 +65,7 @@ Deploy using [Streamlit Community Cloud](https://share.streamlit.io/). Connect y
 
 For best results, upload a JPG, JPEG, PNG or WEBP image containing **1–3 words on a white background**. Use clear, dark, horizontal printed English text and crop unnecessary margins.
 
-Examples: `Hello`, `Good Morning`, `AI is fun`.
+Examples: `Hello`, `Good Morning`.
 
 ## ⚠️ Limitations
 
